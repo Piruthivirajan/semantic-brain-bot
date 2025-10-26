@@ -1,657 +1,1775 @@
 {
   "mama": {
-    "is_a": ["person", "family"],
-    "relation": ["parent", "mother"],
-    "is_important": ["yes"]
+    "is_a": [
+      "person",
+      "family"
+    ],
+    "relation": [
+      "parent",
+      "mother"
+    ],
+    "is_important": [
+      "yes"
+    ]
   },
   "dada": {
-    "is_a": ["person", "family"],
-    "relation": ["parent", "father"],
-    "is_important": ["yes"]
+    "is_a": [
+      "person",
+      "family"
+    ],
+    "relation": [
+      "parent",
+      "father"
+    ],
+    "is_important": [
+      "yes"
+    ]
   },
   "baby": {
-    "is_a": ["person"],
-    "age_group": ["young"],
-    "needs": ["care", "love", "food", "sleep"]
+    "is_a": [
+      "person"
+    ],
+    "age_group": [
+      "young"
+    ],
+    "needs": [
+      "care",
+      "love",
+      "food",
+      "sleep"
+    ]
   },
   "yes": {
-    "is_a": ["answer", "response"],
-    "means": ["agree", "correct", "okay"],
-    "opposite": ["no"]
+    "is_a": [
+      "answer",
+      "response"
+    ],
+    "means": [
+      "agree",
+      "correct",
+      "okay"
+    ],
+    "opposite": [
+      "no"
+    ]
   },
   "no": {
-    "is_a": ["answer", "response"],
-    "means": ["disagree", "wrong"],
-    "opposite": ["yes"]
+    "is_a": [
+      "answer",
+      "response"
+    ],
+    "means": [
+      "disagree",
+      "wrong"
+    ],
+    "opposite": [
+      "yes"
+    ]
   },
   "hello": {
-    "is_a": ["greeting", "word"],
-    "means": ["hi", "greetings"],
-    "used_when": ["meeting_people", "answering_phone"]
+    "is_a": [
+      "greeting",
+      "word"
+    ],
+    "means": [
+      "hi",
+      "greetings"
+    ],
+    "used_when": [
+      "meeting_people",
+      "answering_phone"
+    ]
   },
   "bye": {
-    "is_a": ["greeting", "word"],
-    "means": ["goodbye", "see_you_later"],
-    "used_when": ["leaving", "ending_conversation"]
+    "is_a": [
+      "greeting",
+      "word"
+    ],
+    "means": [
+      "goodbye",
+      "see_you_later"
+    ],
+    "used_when": [
+      "leaving",
+      "ending_conversation"
+    ]
   },
   "please": {
-    "is_a": ["polite_word"],
-    "used_for": ["asking_politely"],
-    "is_good": ["yes"]
+    "is_a": [
+      "polite_word"
+    ],
+    "used_for": [
+      "asking_politely"
+    ],
+    "is_good": [
+      "yes"
+    ]
   },
   "thank_you": {
-    "is_a": ["polite_word"],
-    "means": ["grateful"],
-    "used_when": ["receiving_help", "receiving_gift"]
+    "is_a": [
+      "polite_word"
+    ],
+    "means": [
+      "grateful"
+    ],
+    "used_when": [
+      "receiving_help",
+      "receiving_gift"
+    ]
   },
   "red": {
-    "is_a": ["color"],
-    "seen_in": ["apple", "rose", "stop_sign", "fire_truck"]
+    "is_a": [
+      "color"
+    ],
+    "seen_in": [
+      "apple",
+      "rose",
+      "stop_sign",
+      "fire_truck"
+    ]
   },
   "blue": {
-    "is_a": ["color"],
-    "seen_in": ["sky", "ocean", "blueberry"]
+    "is_a": [
+      "color"
+    ],
+    "seen_in": [
+      "sky",
+      "ocean",
+      "blueberry"
+    ]
   },
   "yellow": {
-    "is_a": ["color"],
-    "seen_in": ["sun", "banana", "lemon", "duck"]
+    "is_a": [
+      "color"
+    ],
+    "seen_in": [
+      "sun",
+      "banana",
+      "lemon",
+      "duck"
+    ]
   },
   "green": {
-    "is_a": ["color"],
-    "seen_in": ["grass", "leaf", "cucumber", "frog"]
+    "is_a": [
+      "color"
+    ],
+    "seen_in": [
+      "grass",
+      "leaf",
+      "cucumber",
+      "frog"
+    ]
   },
   "orange": {
-    "is_a": ["color"],
-    "seen_in": ["orange_fruit", "carrot", "pumpkin"]
+    "is_a": [
+      "color"
+    ],
+    "seen_in": [
+      "orange_fruit",
+      "carrot",
+      "pumpkin"
+    ]
   },
   "purple": {
-    "is_a": ["color"],
-    "seen_in": ["grape", "eggplant", "flower"]
+    "is_a": [
+      "color"
+    ],
+    "seen_in": [
+      "grape",
+      "eggplant",
+      "flower"
+    ]
   },
   "pink": {
-    "is_a": ["color"],
-    "seen_in": ["rose", "pig", "flamingo"]
+    "is_a": [
+      "color"
+    ],
+    "seen_in": [
+      "rose",
+      "pig",
+      "flamingo"
+    ]
   },
   "black": {
-    "is_a": ["color"],
-    "seen_in": ["night", "cat", "crow"]
+    "is_a": [
+      "color"
+    ],
+    "seen_in": [
+      "night",
+      "cat",
+      "crow"
+    ]
   },
   "white": {
-    "is_a": ["color"],
-    "seen_in": ["cloud", "snow", "milk"]
+    "is_a": [
+      "color"
+    ],
+    "seen_in": [
+      "cloud",
+      "snow",
+      "milk"
+    ]
   },
   "circle": {
-    "is_a": ["shape"],
-    "seen_in": ["ball", "wheel", "moon", "sun"]
+    "is_a": [
+      "shape"
+    ],
+    "seen_in": [
+      "ball",
+      "wheel",
+      "moon",
+      "sun"
+    ]
   },
   "square": {
-    "is_a": ["shape"],
-    "seen_in": ["box", "window", "table"]
+    "is_a": [
+      "shape"
+    ],
+    "seen_in": [
+      "box",
+      "window",
+      "table"
+    ]
   },
   "triangle": {
-    "is_a": ["shape"],
-    "seen_in": ["roof", "sandwich", "flag"]
+    "is_a": [
+      "shape"
+    ],
+    "seen_in": [
+      "roof",
+      "sandwich",
+      "flag"
+    ]
   },
   "hand": {
-    "is_a": ["body_part"],
-    "has_count": ["2"],
-    "used_for": ["grabbing", "holding", "waving", "playing"]
+    "is_a": [
+      "body_part"
+    ],
+    "has_count": [
+      "2"
+    ],
+    "used_for": [
+      "grabbing",
+      "holding",
+      "waving",
+      "playing"
+    ]
   },
   "foot": {
-    "is_a": ["body_part"],
-    "has_count": ["2"],
-    "used_for": ["walking", "running", "standing"]
+    "is_a": [
+      "body_part"
+    ],
+    "has_count": [
+      "2"
+    ],
+    "used_for": [
+      "walking",
+      "running",
+      "standing"
+    ]
   },
   "eye": {
-    "is_a": ["body_part"],
-    "has_count": ["2"],
-    "used_for": ["seeing"]
+    "is_a": [
+      "body_part"
+    ],
+    "has_count": [
+      "2"
+    ],
+    "used_for": [
+      "seeing"
+    ]
   },
   "nose": {
-    "is_a": ["body_part"],
-    "has_count": ["1"],
-    "used_for": ["smelling", "breathing"]
+    "is_a": [
+      "body_part"
+    ],
+    "has_count": [
+      "1"
+    ],
+    "used_for": [
+      "smelling",
+      "breathing"
+    ]
   },
   "mouth": {
-    "is_a": ["body_part"],
-    "has_count": ["1"],
-    "used_for": ["eating", "talking", "drinking"]
+    "is_a": [
+      "body_part"
+    ],
+    "has_count": [
+      "1"
+    ],
+    "used_for": [
+      "eating",
+      "talking",
+      "drinking"
+    ]
   },
   "ear": {
-    "is_a": ["body_part"],
-    "has_count": ["2"],
-    "used_for": ["hearing"]
+    "is_a": [
+      "body_part"
+    ],
+    "has_count": [
+      "2"
+    ],
+    "used_for": [
+      "hearing"
+    ]
   },
   "dog": {
-    "is_a": ["animal", "pet"],
-    "says": ["woof", "bark"],
-    "has_legs": ["4"],
-    "has_color": ["brown", "black", "white", "yellow"],
-    "a_type_of": ["mammal"]
+    "is_a": [
+      "animal",
+      "pet"
+    ],
+    "says": [
+      "woof",
+      "bark"
+    ],
+    "has_legs": [
+      "4"
+    ],
+    "has_color": [
+      "brown",
+      "black",
+      "white",
+      "yellow"
+    ],
+    "a_type_of": [
+      "mammal"
+    ]
   },
   "cat": {
-    "is_a": ["animal", "pet"],
-    "says": ["meow"],
-    "has_legs": ["4"],
-    "has_color": ["orange", "black", "white", "gray"]
+    "is_a": [
+      "animal",
+      "pet"
+    ],
+    "says": [
+      "meow"
+    ],
+    "has_legs": [
+      "4"
+    ],
+    "has_color": [
+      "orange",
+      "black",
+      "white",
+      "gray"
+    ]
   },
   "duck": {
-    "is_a": ["animal", "bird"],
-    "says": ["quack"],
-    "has_legs": ["2"],
-    "has_color": ["yellow", "green", "white"]
+    "is_a": [
+      "animal",
+      "bird"
+    ],
+    "says": [
+      "quack"
+    ],
+    "has_legs": [
+      "2"
+    ],
+    "has_color": [
+      "yellow",
+      "green",
+      "white"
+    ]
   },
   "cow": {
-    "is_a": ["animal", "farm_animal"],
-    "says": ["moo"],
-    "has_legs": ["4"],
-    "has_color": ["black", "white"]
+    "is_a": [
+      "animal",
+      "farm_animal"
+    ],
+    "says": [
+      "moo"
+    ],
+    "has_legs": [
+      "4"
+    ],
+    "has_color": [
+      "black",
+      "white"
+    ]
   },
   "pig": {
-    "is_a": ["animal", "farm_animal"],
-    "says": ["oink"],
-    "has_legs": ["4"],
-    "has_color": ["pink", "black"]
+    "is_a": [
+      "animal",
+      "farm_animal"
+    ],
+    "says": [
+      "oink"
+    ],
+    "has_legs": [
+      "4"
+    ],
+    "has_color": [
+      "pink",
+      "black"
+    ]
   },
   "chicken": {
-    "is_a": ["animal", "farm_animal", "bird"],
-    "says": ["cluck", "cock_a_doodle_doo"],
-    "has_legs": ["2"],
-    "has_color": ["white", "brown", "red"]
+    "is_a": [
+      "animal",
+      "farm_animal",
+      "bird"
+    ],
+    "says": [
+      "cluck",
+      "cock_a_doodle_doo"
+    ],
+    "has_legs": [
+      "2"
+    ],
+    "has_color": [
+      "white",
+      "brown",
+      "red"
+    ]
   },
   "sheep": {
-    "is_a": ["animal", "farm_animal"],
-    "says": ["baa"],
-    "has_legs": ["4"],
-    "has_color": ["white", "black"]
+    "is_a": [
+      "animal",
+      "farm_animal"
+    ],
+    "says": [
+      "baa"
+    ],
+    "has_legs": [
+      "4"
+    ],
+    "has_color": [
+      "white",
+      "black"
+    ]
   },
   "horse": {
-    "is_a": ["animal", "farm_animal"],
-    "says": ["neigh"],
-    "has_legs": ["4"],
-    "has_color": ["brown", "black", "white"]
+    "is_a": [
+      "animal",
+      "farm_animal"
+    ],
+    "says": [
+      "neigh"
+    ],
+    "has_legs": [
+      "4"
+    ],
+    "has_color": [
+      "brown",
+      "black",
+      "white"
+    ]
   },
   "bird": {
-    "is_a": ["animal"],
-    "says": ["tweet", "chirp"],
-    "has_legs": ["2"],
-    "can_fly": ["yes"]
+    "is_a": [
+      "animal"
+    ],
+    "says": [
+      "tweet",
+      "chirp"
+    ],
+    "has_legs": [
+      "2"
+    ],
+    "can_fly": [
+      "yes"
+    ]
   },
   "fish": {
-    "is_a": ["animal"],
-    "lives_in": ["water"],
-    "has_color": ["orange", "blue", "red", "gold"]
+    "is_a": [
+      "animal"
+    ],
+    "lives_in": [
+      "water"
+    ],
+    "has_color": [
+      "orange",
+      "blue",
+      "red",
+      "gold"
+    ]
   },
   "elephant": {
-    "is_a": ["animal", "wild_animal"],
-    "says": ["trumpet"],
-    "has_legs": ["4"],
-    "has_color": ["gray"]
+    "is_a": [
+      "animal",
+      "wild_animal"
+    ],
+    "says": [
+      "trumpet"
+    ],
+    "has_legs": [
+      "4"
+    ],
+    "has_color": [
+      "gray"
+    ]
   },
   "lion": {
-    "is_a": ["animal", "wild_animal"],
-    "says": ["roar"],
-    "has_legs": ["4"],
-    "has_color": ["yellow", "brown"]
+    "is_a": [
+      "animal",
+      "wild_animal"
+    ],
+    "says": [
+      "roar"
+    ],
+    "has_legs": [
+      "4"
+    ],
+    "has_color": [
+      "yellow",
+      "brown"
+    ]
   },
   "tiger": {
-    "is_a": ["animal", "wild_animal"],
-    "says": ["roar", "growl"],
-    "has_legs": ["4"],
-    "has_color": ["orange", "black"]
+    "is_a": [
+      "animal",
+      "wild_animal"
+    ],
+    "says": [
+      "roar",
+      "growl"
+    ],
+    "has_legs": [
+      "4"
+    ],
+    "has_color": [
+      "orange",
+      "black"
+    ]
   },
   "monkey": {
-    "is_a": ["animal", "wild_animal"],
-    "says": ["ooh", "ahh"],
-    "has_legs": ["2"],
-    "has_color": ["brown"]
+    "is_a": [
+      "animal",
+      "wild_animal"
+    ],
+    "says": [
+      "ooh",
+      "ahh"
+    ],
+    "has_legs": [
+      "2"
+    ],
+    "has_color": [
+      "brown"
+    ]
   },
   "eat": {
-    "is_a": ["action"],
-    "what": ["food"],
-    "important_for": ["living", "growing"]
+    "is_a": [
+      "action"
+    ],
+    "what": [
+      "food"
+    ],
+    "important_for": [
+      "living",
+      "growing"
+    ]
   },
   "drinking": {
-    "is_a": ["action"],
-    "what": ["water", "milk", "juice"],
-    "important_for": ["living", "health"]
+    "is_a": [
+      "action"
+    ],
+    "what": [
+      "water",
+      "milk",
+      "juice"
+    ],
+    "important_for": [
+      "living",
+      "health"
+    ]
   },
   "sleep": {
-    "is_a": ["action", "need"],
-    "when": ["tired", "night"],
-    "good_for": ["body", "brain"]
+    "is_a": [
+      "action",
+      "need"
+    ],
+    "when": [
+      "tired",
+      "night"
+    ],
+    "good_for": [
+      "body",
+      "brain"
+    ]
   },
   "play": {
-    "is_a": ["action"],
-    "with": ["toys", "friends"],
-    "feels": ["fun", "good"]
+    "is_a": [
+      "action"
+    ],
+    "with": [
+      "toys",
+      "friends"
+    ],
+    "feels": [
+      "fun",
+      "good"
+    ]
   },
   "walk": {
-    "is_a": ["action"],
-    "with": ["legs", "feet"],
-    "where": ["anywhere"]
+    "is_a": [
+      "action"
+    ],
+    "with": [
+      "legs",
+      "feet"
+    ],
+    "where": [
+      "anywhere"
+    ]
   },
   "run": {
-    "is_a": ["action"],
-    "faster_than": ["walk"],
-    "with": ["legs"]
+    "is_a": [
+      "action"
+    ],
+    "faster_than": [
+      "walk"
+    ],
+    "with": [
+      "legs"
+    ]
   },
   "drink": {
-    "category_of": ["milk", "water", "juice"],
-    "for": ["drinking"],
-    "important_for": ["hydrating", "health"],
-    "is_a": ["food", "liquid"]
+    "category_of": [
+      "milk",
+      "water",
+      "juice"
+    ],
+    "for": [
+      "drinking"
+    ],
+    "important_for": [
+      "hydrating",
+      "health"
+    ],
+    "is_a": [
+      "food",
+      "liquid"
+    ]
   },
   "ball": {
-    "is_a": ["toy"],
-    "has_color": ["red", "blue", "yellow", "green"],
-    "shape": ["circle"],
-    "played_with": ["yes"]
+    "is_a": [
+      "toy"
+    ],
+    "has_color": [
+      "red",
+      "blue",
+      "yellow",
+      "green"
+    ],
+    "shape": [
+      "circle"
+    ],
+    "played_with": [
+      "yes"
+    ]
   },
   "car": {
-    "is_a": ["vehicle", "transportation"],
-    "has_color": ["red", "blue", "white", "black"],
-    "has_wheels": ["4"],
-    "carries": ["people", "things"]
+    "is_a": [
+      "vehicle",
+      "transportation"
+    ],
+    "has_color": [
+      "red",
+      "blue",
+      "white",
+      "black"
+    ],
+    "has_wheels": [
+      "4"
+    ],
+    "carries": [
+      "people",
+      "things"
+    ]
   },
   "truck": {
-    "is_a": ["vehicle", "transportation"],
-    "has_color": ["red", "blue", "white", "yellow"],
-    "has_wheels": ["4", "6", "10"],
-    "carries": ["large_things"]
+    "is_a": [
+      "vehicle",
+      "transportation"
+    ],
+    "has_color": [
+      "red",
+      "blue",
+      "white",
+      "yellow"
+    ],
+    "has_wheels": [
+      "4",
+      "6",
+      "10"
+    ],
+    "carries": [
+      "large_things"
+    ]
   },
   "bus": {
-    "is_a": ["vehicle", "transportation"],
-    "has_color": ["yellow", "red", "blue"],
-    "has_wheels": ["6", "4"],
-    "carries": ["many_people"]
+    "is_a": [
+      "vehicle",
+      "transportation"
+    ],
+    "has_color": [
+      "yellow",
+      "red",
+      "blue"
+    ],
+    "has_wheels": [
+      "6",
+      "4"
+    ],
+    "carries": [
+      "many_people"
+    ]
   },
   "apple": {
-    "is_a": ["fruit", "food"],
-    "has_color": ["red", "green", "yellow"],
-    "shape": ["round"],
-    "eaten_raw": ["yes"]
+    "is_a": [
+      "fruit",
+      "food"
+    ],
+    "has_color": [
+      "red",
+      "green",
+      "yellow"
+    ],
+    "shape": [
+      "round"
+    ],
+    "eaten_raw": [
+      "yes"
+    ]
   },
   "banana": {
-    "is_a": ["fruit", "food"],
-    "has_color": ["yellow"],
-    "shape": ["curved"],
-    "eaten_raw": ["yes"]
+    "is_a": [
+      "fruit",
+      "food"
+    ],
+    "has_color": [
+      "yellow"
+    ],
+    "shape": [
+      "curved"
+    ],
+    "eaten_raw": [
+      "yes"
+    ]
   },
   "milk": {
-    "is_a": ["drink", "food"],
-    "has_color": ["white"],
-    "comes_from": ["cow"],
-    "good_for": ["babies", "health"]
+    "is_a": [
+      "drink",
+      "food"
+    ],
+    "has_color": [
+      "white"
+    ],
+    "comes_from": [
+      "cow"
+    ],
+    "good_for": [
+      "babies",
+      "health"
+    ]
   },
   "water": {
-    "is_a": ["liquid"],
-    "has_color": ["clear", "blue"],
-    "found_in": ["bottle", "cup", "ocean", "river"],
-    "used_for": ["drinking", "washing", "swimming"]
+    "is_a": [
+      "liquid"
+    ],
+    "has_color": [
+      "clear",
+      "blue"
+    ],
+    "found_in": [
+      "bottle",
+      "cup",
+      "ocean",
+      "river"
+    ],
+    "used_for": [
+      "drinking",
+      "washing",
+      "swimming"
+    ]
   },
   "bread": {
-    "is_a": ["food"],
-    "has_color": ["brown", "white"],
-    "made_from": ["flour"],
-    "eaten_with": ["butter", "jam"]
+    "is_a": [
+      "food"
+    ],
+    "has_color": [
+      "brown",
+      "white"
+    ],
+    "made_from": [
+      "flour"
+    ],
+    "eaten_with": [
+      "butter",
+      "jam"
+    ]
   },
   "sun": {
-    "is_a": ["star", "light_source"],
-    "has_color": ["yellow", "orange", "red"],
-    "seen_in": ["day"],
-    "gives": ["light", "warmth"]
+    "is_a": [
+      "star",
+      "light_source"
+    ],
+    "has_color": [
+      "yellow",
+      "orange",
+      "red"
+    ],
+    "seen_in": [
+      "day"
+    ],
+    "gives": [
+      "light",
+      "warmth"
+    ]
   },
   "moon": {
-    "is_a": ["celestial_body"],
-    "has_color": ["white", "gray", "yellow"],
-    "seen_in": ["night"],
-    "shape": ["circle", "crescent"]
+    "is_a": [
+      "celestial_body"
+    ],
+    "has_color": [
+      "white",
+      "gray",
+      "yellow"
+    ],
+    "seen_in": [
+      "night"
+    ],
+    "shape": [
+      "circle",
+      "crescent"
+    ]
   },
   "star": {
-    "is_a": ["celestial_body"],
-    "has_color": ["white", "yellow", "blue", "red"],
-    "seen_in": ["night"],
-    "shines": ["yes"]
+    "is_a": [
+      "celestial_body"
+    ],
+    "has_color": [
+      "white",
+      "yellow",
+      "blue",
+      "red"
+    ],
+    "seen_in": [
+      "night"
+    ],
+    "shines": [
+      "yes"
+    ]
   },
   "day": {
-    "is_a": ["time_period"],
-    "has": ["sun", "light"],
-    "opposite": ["night"],
-    "longer": ["yes"]
+    "is_a": [
+      "time_period"
+    ],
+    "has": [
+      "sun",
+      "light"
+    ],
+    "opposite": [
+      "night"
+    ],
+    "longer": [
+      "yes"
+    ]
   },
   "night": {
-    "is_a": ["time_period"],
-    "has": ["moon", "darkness", "stars"],
-    "opposite": ["day"],
-    "longer": ["no"]
+    "is_a": [
+      "time_period"
+    ],
+    "has": [
+      "moon",
+      "darkness",
+      "stars"
+    ],
+    "opposite": [
+      "day"
+    ],
+    "longer": [
+      "no"
+    ]
   },
   "one": {
-    "is_a": ["number"],
-    "value": ["1"],
-    "written_as": ["1"]
+    "is_a": [
+      "number"
+    ],
+    "value": [
+      "1"
+    ],
+    "written_as": [
+      "1"
+    ]
   },
   "two": {
-    "is_a": ["number"],
-    "value": ["2"],
-    "written_as": ["2"]
+    "is_a": [
+      "number"
+    ],
+    "value": [
+      "2"
+    ],
+    "written_as": [
+      "2"
+    ]
   },
   "three": {
-    "is_a": ["number"],
-    "value": ["3"],
-    "written_as": ["3"]
+    "is_a": [
+      "number"
+    ],
+    "value": [
+      "3"
+    ],
+    "written_as": [
+      "3"
+    ]
   },
   "up": {
-    "is_a": ["direction"],
-    "opposite": ["down"],
-    "example": ["sky", "top", "high"]
+    "is_a": [
+      "direction"
+    ],
+    "opposite": [
+      "down"
+    ],
+    "example": [
+      "sky",
+      "top",
+      "high"
+    ]
   },
   "down": {
-    "is_a": ["direction"],
-    "opposite": ["up"],
-    "example": ["ground", "bottom", "low"]
+    "is_a": [
+      "direction"
+    ],
+    "opposite": [
+      "up"
+    ],
+    "example": [
+      "ground",
+      "bottom",
+      "low"
+    ]
   },
   "happy": {
-    "is_a": ["emotion", "feeling"],
-    "feels": ["good"],
-    "shows_as": ["smile", "laugh"]
+    "is_a": [
+      "emotion",
+      "feeling"
+    ],
+    "feels": [
+      "good"
+    ],
+    "shows_as": [
+      "smile",
+      "laugh"
+    ]
   },
   "sad": {
-    "is_a": ["emotion", "feeling"],
-    "feels": ["bad"],
-    "shows_as": ["tears", "frown"]
+    "is_a": [
+      "emotion",
+      "feeling"
+    ],
+    "feels": [
+      "bad"
+    ],
+    "shows_as": [
+      "tears",
+      "frown"
+    ]
   },
   "toys": {
-    "category_of": ["ball", "doll", "blocks", "car"],
-    "used_for": ["playing", "learning", "fun"],
-    "for_ages": ["children"]
+    "category_of": [
+      "ball",
+      "doll",
+      "blocks",
+      "car"
+    ],
+    "used_for": [
+      "playing",
+      "learning",
+      "fun"
+    ],
+    "for_ages": [
+      "children"
+    ]
   },
   "animal": {
-    "category_of": ["dog", "cat", "duck", "cow", "pig", "sheep", "horse", "chicken", "elephant", "lion", "tiger", "monkey", "bird", "fish"],
-    "found_in": ["farm", "forest", "jungle", "ocean", "home", "zoo"],
-    "breathes": ["yes"],
-    "moves": ["yes"],
-    "needs": ["food", "water", "air"]
+    "category_of": [
+      "dog",
+      "cat",
+      "duck",
+      "cow",
+      "pig",
+      "sheep",
+      "horse",
+      "chicken",
+      "elephant",
+      "lion",
+      "tiger",
+      "monkey",
+      "bird",
+      "fish"
+    ],
+    "found_in": [
+      "farm",
+      "forest",
+      "jungle",
+      "ocean",
+      "home",
+      "zoo"
+    ],
+    "breathes": [
+      "yes"
+    ],
+    "moves": [
+      "yes"
+    ],
+    "needs": [
+      "food",
+      "water",
+      "air"
+    ]
   },
   "pet": {
-    "category_of": ["dog", "cat", "bird", "fish"],
-    "lives_with": ["people"],
-    "cared_for_by": ["humans"],
-    "is_a": ["animal"]
+    "category_of": [
+      "dog",
+      "cat",
+      "bird",
+      "fish"
+    ],
+    "lives_with": [
+      "people"
+    ],
+    "cared_for_by": [
+      "humans"
+    ],
+    "is_a": [
+      "animal"
+    ]
   },
   "farm_animal": {
-    "category_of": ["cow", "pig", "sheep", "horse", "chicken"],
-    "found_in": ["farm"],
-    "raised_for": ["food", "milk", "eggs", "wool"],
-    "is_a": ["animal"]
+    "category_of": [
+      "cow",
+      "pig",
+      "sheep",
+      "horse",
+      "chicken"
+    ],
+    "found_in": [
+      "farm"
+    ],
+    "raised_for": [
+      "food",
+      "milk",
+      "eggs",
+      "wool"
+    ],
+    "is_a": [
+      "animal"
+    ]
   },
   "wild_animal": {
-    "category_of": ["elephant", "lion", "tiger", "monkey"],
-    "found_in": ["jungle", "forest", "savanna"],
-    "not_domesticated": ["yes"],
-    "is_a": ["animal"]
+    "category_of": [
+      "elephant",
+      "lion",
+      "tiger",
+      "monkey"
+    ],
+    "found_in": [
+      "jungle",
+      "forest",
+      "savanna"
+    ],
+    "not_domesticated": [
+      "yes"
+    ],
+    "is_a": [
+      "animal"
+    ]
   },
   "color": {
-    "category_of": ["red", "blue", "yellow", "green", "orange", "purple", "pink", "black", "white"],
-    "seen_in": ["everything"],
-    "used_for": ["describing_things", "coloring"]
+    "category_of": [
+      "red",
+      "blue",
+      "yellow",
+      "green",
+      "orange",
+      "purple",
+      "pink",
+      "black",
+      "white"
+    ],
+    "seen_in": [
+      "everything"
+    ],
+    "used_for": [
+      "describing_things",
+      "coloring"
+    ]
   },
   "shape": {
-    "category_of": ["circle", "square", "triangle"],
-    "used_in": ["objects", "design"],
-    "has": ["sides"]
+    "category_of": [
+      "circle",
+      "square",
+      "triangle"
+    ],
+    "used_in": [
+      "objects",
+      "design"
+    ],
+    "has": [
+      "sides"
+    ]
   },
   "body_part": {
-    "category_of": ["hand", "foot", "eye", "nose", "mouth", "ear"],
-    "important_for": ["living"],
-    "count": ["many"],
-    "part_of": ["body", "person"]
+    "category_of": [
+      "hand",
+      "foot",
+      "eye",
+      "nose",
+      "mouth",
+      "ear"
+    ],
+    "important_for": [
+      "living"
+    ],
+    "count": [
+      "many"
+    ],
+    "part_of": [
+      "body",
+      "person"
+    ]
   },
   "toy": {
-    "category_of": ["ball", "doll", "blocks", "car"],
-    "used_for": ["playing", "learning", "fun"],
-    "for_ages": ["children"]
+    "category_of": [
+      "ball",
+      "doll",
+      "blocks",
+      "car"
+    ],
+    "used_for": [
+      "playing",
+      "learning",
+      "fun"
+    ],
+    "for_ages": [
+      "children"
+    ]
   },
   "vehicle": {
-    "category_of": ["car", "truck", "bus"],
-    "used_for": ["transportation"],
-    "needs": ["driver", "fuel"],
-    "has": ["wheels", "engine"]
+    "category_of": [
+      "car",
+      "truck",
+      "bus"
+    ],
+    "used_for": [
+      "transportation"
+    ],
+    "needs": [
+      "driver",
+      "fuel"
+    ],
+    "has": [
+      "wheels",
+      "engine"
+    ]
   },
   "fruit": {
-    "category_of": ["apple", "banana"],
-    "from": ["tree", "plant"],
-    "has": ["seeds"],
-    "eaten": ["yes"],
-    "is_a": ["food"]
+    "category_of": [
+      "apple",
+      "banana"
+    ],
+    "from": [
+      "tree",
+      "plant"
+    ],
+    "has": [
+      "seeds"
+    ],
+    "eaten": [
+      "yes"
+    ],
+    "is_a": [
+      "food"
+    ]
   },
   "food": {
-    "category_of": ["apple", "banana", "milk", "bread", "water"],
-    "for": ["eating", "drinking"],
-    "gives": ["energy", "nutrition"],
-    "from": ["animals", "plants", "trees"]
+    "category_of": [
+      "apple",
+      "banana",
+      "milk",
+      "bread",
+      "water"
+    ],
+    "for": [
+      "eating",
+      "drinking"
+    ],
+    "gives": [
+      "energy",
+      "nutrition"
+    ],
+    "from": [
+      "animals",
+      "plants",
+      "trees"
+    ]
   },
   "liquid": {
-    "category_of": ["water", "milk", "juice"],
-    "flows": ["yes"],
-    "has_no_fixed_shape": ["yes"],
-    "fills_container": ["yes"]
+    "category_of": [
+      "water",
+      "milk",
+      "juice"
+    ],
+    "flows": [
+      "yes"
+    ],
+    "has_no_fixed_shape": [
+      "yes"
+    ],
+    "fills_container": [
+      "yes"
+    ]
   },
   "person": {
-    "category_of": ["mama", "dada", "baby"],
-    "has": ["body", "feelings", "thoughts"],
-    "can": ["talk", "walk", "think"],
-    "needs": ["food", "water", "sleep", "air"]
+    "category_of": [
+      "mama",
+      "dada",
+      "baby"
+    ],
+    "has": [
+      "body",
+      "feelings",
+      "thoughts"
+    ],
+    "can": [
+      "talk",
+      "walk",
+      "think"
+    ],
+    "needs": [
+      "food",
+      "water",
+      "sleep",
+      "air"
+    ]
   },
   "family": {
-    "category_of": ["mama", "dada", "baby"],
-    "loves": ["each_other"],
-    "helps": ["each_other"]
+    "category_of": [
+      "mama",
+      "dada",
+      "baby"
+    ],
+    "loves": [
+      "each_other"
+    ],
+    "helps": [
+      "each_other"
+    ]
   },
   "grandma": {
-    "is_a": ["person", "family"],
-    "relation": ["grandparent", "grandmother"],
-    "a_type_of": ["elderly"]
+    "is_a": [
+      "person",
+      "family"
+    ],
+    "relation": [
+      "grandparent",
+      "grandmother"
+    ],
+    "a_type_of": [
+      "elderly"
+    ]
   },
   "grandpa": {
-    "is_a": ["person", "family"],
-    "relation": ["grandparent", "grandfather"],
-    "a_type_of": ["elderly"]
+    "is_a": [
+      "person",
+      "family"
+    ],
+    "relation": [
+      "grandparent",
+      "grandfather"
+    ],
+    "a_type_of": [
+      "elderly"
+    ]
   },
   "sister": {
-    "is_a": ["person", "family"],
-    "relation": ["sibling"],
-    "has_gender": ["female"]
+    "is_a": [
+      "person",
+      "family"
+    ],
+    "relation": [
+      "sibling"
+    ],
+    "has_gender": [
+      "female"
+    ]
   },
   "brother": {
-    "is_a": ["person", "family"],
-    "relation": ["sibling"],
-    "has_gender": ["male"]
+    "is_a": [
+      "person",
+      "family"
+    ],
+    "relation": [
+      "sibling"
+    ],
+    "has_gender": [
+      "male"
+    ]
   },
   "cup": {
-    "is_a": ["object"],
-    "used_for": ["drinking", "holding_water"],
-    "made_of": ["plastic", "ceramic", "glass"]
+    "is_a": [
+      "object"
+    ],
+    "used_for": [
+      "drinking",
+      "holding_water"
+    ],
+    "made_of": [
+      "plastic",
+      "ceramic",
+      "glass"
+    ]
   },
   "spoon": {
-    "is_a": ["utensil", "object"],
-    "used_for": ["eating", "mixing"],
-    "made_of": ["metal", "plastic"]
+    "is_a": [
+      "utensil",
+      "object"
+    ],
+    "used_for": [
+      "eating",
+      "mixing"
+    ],
+    "made_of": [
+      "metal",
+      "plastic"
+    ]
   },
   "fork": {
-    "is_a": ["utensil", "object"],
-    "used_for": ["eating"],
-    "has_prongs": ["3", "4"],
-    "made_of": ["metal", "plastic"]
+    "is_a": [
+      "utensil",
+      "object"
+    ],
+    "used_for": [
+      "eating"
+    ],
+    "has_prongs": [
+      "3",
+      "4"
+    ],
+    "made_of": [
+      "metal",
+      "plastic"
+    ]
   },
   "plate": {
-    "is_a": ["utensil", "object"],
-    "used_for": ["holding_food"],
-    "made_of": ["ceramic", "plastic"]
+    "is_a": [
+      "utensil",
+      "object"
+    ],
+    "used_for": [
+      "holding_food"
+    ],
+    "made_of": [
+      "ceramic",
+      "plastic"
+    ]
   },
   "bottle": {
-    "is_a": ["object"],
-    "used_for": ["drinking", "storing"],
-    "from": ["baby", "plastic"]
+    "is_a": [
+      "object"
+    ],
+    "used_for": [
+      "drinking",
+      "storing"
+    ],
+    "from": [
+      "baby",
+      "plastic"
+    ]
   },
   "blanket": {
-    "is_a": ["object"],
-    "used_for": ["keeping_warm", "comfort"],
-    "soft": ["yes"]
+    "is_a": [
+      "object"
+    ],
+    "used_for": [
+      "keeping_warm",
+      "comfort"
+    ],
+    "soft": [
+      "yes"
+    ]
   },
   "pillow": {
-    "is_a": ["object"],
-    "used_for": ["sleeping", "comfort"],
-    "soft": ["yes"],
-    "found_on": ["bed"]
+    "is_a": [
+      "object"
+    ],
+    "used_for": [
+      "sleeping",
+      "comfort"
+    ],
+    "soft": [
+      "yes"
+    ],
+    "found_on": [
+      "bed"
+    ]
   },
   "bed": {
-    "is_a": ["furniture", "object"],
-    "used_for": ["sleeping", "resting"],
-    "has": ["pillow", "blanket"]
+    "is_a": [
+      "furniture",
+      "object"
+    ],
+    "used_for": [
+      "sleeping",
+      "resting"
+    ],
+    "has": [
+      "pillow",
+      "blanket"
+    ]
   },
   "chair": {
-    "is_a": ["furniture", "object"],
-    "used_for": ["sitting"],
-    "has_legs": ["4"]
+    "is_a": [
+      "furniture",
+      "object"
+    ],
+    "used_for": [
+      "sitting"
+    ],
+    "has_legs": [
+      "4"
+    ]
   },
   "table": {
-    "is_a": ["furniture", "object"],
-    "used_for": ["eating", "working", "playing"],
-    "has_legs": ["4"]
+    "is_a": [
+      "furniture",
+      "object"
+    ],
+    "used_for": [
+      "eating",
+      "working",
+      "playing"
+    ],
+    "has_legs": [
+      "4"
+    ]
   },
   "door": {
-    "is_a": ["object"],
-    "used_for": ["entering", "leaving", "closing_room"],
-    "opens": ["yes"],
-    "closes": ["yes"]
+    "is_a": [
+      "object"
+    ],
+    "used_for": [
+      "entering",
+      "leaving",
+      "closing_room"
+    ],
+    "opens": [
+      "yes"
+    ],
+    "closes": [
+      "yes"
+    ]
   },
   "window": {
-    "is_a": ["object"],
-    "used_for": ["seeing_outside", "light"],
-    "made_of": ["glass"]
+    "is_a": [
+      "object"
+    ],
+    "used_for": [
+      "seeing_outside",
+      "light"
+    ],
+    "made_of": [
+      "glass"
+    ]
   },
   "book": {
-    "is_a": ["object"],
-    "used_for": ["reading", "learning", "stories"],
-    "has": ["pages", "pictures"]
+    "is_a": [
+      "object"
+    ],
+    "used_for": [
+      "reading",
+      "learning",
+      "stories"
+    ],
+    "has": [
+      "pages",
+      "pictures"
+    ]
   },
   "doll": {
-    "is_a": ["toy"],
-    "looks_like": ["baby", "person"],
-    "played_with": ["yes"]
+    "is_a": [
+      "toy"
+    ],
+    "looks_like": [
+      "baby",
+      "person"
+    ],
+    "played_with": [
+      "yes"
+    ]
   },
   "teddy_bear": {
-    "is_a": ["toy"],
-    "looks_like": ["bear"],
-    "soft": ["yes"],
-    "played_with": ["yes"]
+    "is_a": [
+      "toy"
+    ],
+    "looks_like": [
+      "bear"
+    ],
+    "soft": [
+      "yes"
+    ],
+    "played_with": [
+      "yes"
+    ]
   },
   "big": {
-    "is_a": ["size_word"],
-    "means": ["large", "huge"],
-    "opposite": ["small"]
+    "is_a": [
+      "size_word"
+    ],
+    "means": [
+      "large",
+      "huge"
+    ],
+    "opposite": [
+      "small"
+    ]
   },
   "small": {
-    "is_a": ["size_word"],
-    "means": ["tiny", "little"],
-    "opposite": ["big"]
+    "is_a": [
+      "size_word"
+    ],
+    "means": [
+      "tiny",
+      "little"
+    ],
+    "opposite": [
+      "big"
+    ]
   },
   "hot": {
-    "is_a": ["temperature_word"],
-    "feels": ["warm", "burning"],
-    "opposite": ["cold"]
+    "is_a": [
+      "temperature_word"
+    ],
+    "feels": [
+      "warm",
+      "burning"
+    ],
+    "opposite": [
+      "cold"
+    ]
   },
   "cold": {
-    "is_a": ["temperature_word"],
-    "feels": ["cool", "freezing"],
-    "opposite": ["hot"]
+    "is_a": [
+      "temperature_word"
+    ],
+    "feels": [
+      "cool",
+      "freezing"
+    ],
+    "opposite": [
+      "hot"
+    ]
   },
   "sit": {
-    "is_a": ["action"],
-    "with": ["bottom"],
-    "opposite": ["stand"]
+    "is_a": [
+      "action"
+    ],
+    "with": [
+      "bottom"
+    ],
+    "opposite": [
+      "stand"
+    ]
   },
   "stand": {
-    "is_a": ["action"],
-    "with": ["legs"],
-    "opposite": ["sit"]
+    "is_a": [
+      "action"
+    ],
+    "with": [
+      "legs"
+    ],
+    "opposite": [
+      "sit"
+    ]
   },
   "jump": {
-    "is_a": ["action"],
-    "moves": ["up"],
-    "fun": ["yes"]
+    "is_a": [
+      "action"
+    ],
+    "moves": [
+      "up"
+    ],
+    "fun": [
+      "yes"
+    ]
   },
   "give": {
-    "is_a": ["action"],
-    "with": ["hand"],
-    "means": ["share", "offer"]
+    "is_a": [
+      "action"
+    ],
+    "with": [
+      "hand"
+    ],
+    "means": [
+      "share",
+      "offer"
+    ]
   },
   "take": {
-    "is_a": ["action"],
-    "with": ["hand"],
-    "opposite": ["give"]
+    "is_a": [
+      "action"
+    ],
+    "with": [
+      "hand"
+    ],
+    "opposite": [
+      "give"
+    ]
   },
   "rice": {
-    "is_a": ["food", "grain"],
-    "color": ["white"],
-    "from": ["plant"]
+    "is_a": [
+      "food",
+      "grain"
+    ],
+    "color": [
+      "white"
+    ],
+    "from": [
+      "plant"
+    ]
   },
   "egg": {
-    "is_a": ["food"],
-    "from": ["chicken"],
-    "has_color": ["white", "brown"]
+    "is_a": [
+      "food"
+    ],
+    "from": [
+      "chicken"
+    ],
+    "has_color": [
+      "white",
+      "brown"
+    ]
   },
   "cookie": {
-    "is_a": ["food", "snack"],
-    "sweet": ["yes"],
-    "eaten": ["yes"]
+    "is_a": [
+      "food",
+      "snack"
+    ],
+    "sweet": [
+      "yes"
+    ],
+    "eaten": [
+      "yes"
+    ]
   },
   "juice": {
-    "is_a": ["drink", "food"],
-    "from": ["fruit"],
-    "sweet": ["yes"],
-    "has_color": ["orange", "red", "purple"]
+    "is_a": [
+      "drink",
+      "food"
+    ],
+    "from": [
+      "fruit"
+    ],
+    "sweet": [
+      "yes"
+    ],
+    "has_color": [
+      "orange",
+      "red",
+      "purple"
+    ]
   },
   "shirt": {
-    "is_a": ["clothing"],
-    "worn_on": ["top", "body"],
-    "has_sleeves": ["yes"]
+    "is_a": [
+      "clothing"
+    ],
+    "worn_on": [
+      "top",
+      "body"
+    ],
+    "has_sleeves": [
+      "yes"
+    ]
   },
   "pants": {
-    "is_a": ["clothing"],
-    "worn_on": ["legs"],
-    "has_legs": ["2"]
+    "is_a": [
+      "clothing"
+    ],
+    "worn_on": [
+      "legs"
+    ],
+    "has_legs": [
+      "2"
+    ]
   },
   "shoes": {
-    "is_a": ["clothing"],
-    "worn_on": ["feet"],
-    "protects": ["feet"]
+    "is_a": [
+      "clothing"
+    ],
+    "worn_on": [
+      "feet"
+    ],
+    "protects": [
+      "feet"
+    ]
   },
   "socks": {
-    "is_a": ["clothing"],
-    "worn_on": ["feet"],
-    "under": ["shoes"],
-    "soft": ["yes"]
+    "is_a": [
+      "clothing"
+    ],
+    "worn_on": [
+      "feet"
+    ],
+    "under": [
+      "shoes"
+    ],
+    "soft": [
+      "yes"
+    ]
   },
   "hat": {
-    "is_a": ["clothing"],
-    "worn_on": ["head"],
-    "protects_from": ["sun"]
+    "is_a": [
+      "clothing"
+    ],
+    "worn_on": [
+      "head"
+    ],
+    "protects_from": [
+      "sun"
+    ]
   },
   "tree": {
-    "is_a": ["plant"],
-    "has": ["leaves", "branches", "trunk"],
-    "tall": ["yes"]
+    "is_a": [
+      "plant"
+    ],
+    "has": [
+      "leaves",
+      "branches",
+      "trunk"
+    ],
+    "tall": [
+      "yes"
+    ]
   },
   "flower": {
-    "is_a": ["plant"],
-    "has": ["petals", "pretty"],
-    "has_color": ["many_colors"]
+    "is_a": [
+      "plant"
+    ],
+    "has": [
+      "petals",
+      "pretty"
+    ],
+    "has_color": [
+      "many_colors"
+    ]
   },
   "house": {
-    "is_a": ["building", "place"],
-    "has": ["rooms", "doors", "windows"],
-    "lives_in": ["family", "people"]
+    "is_a": [
+      "building",
+      "place"
+    ],
+    "has": [
+      "rooms",
+      "doors",
+      "windows"
+    ],
+    "lives_in": [
+      "family",
+      "people"
+    ]
   }
 }
